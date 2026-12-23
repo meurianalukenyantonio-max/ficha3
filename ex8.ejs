@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Exercício 8 - Cartões Responsivos</title>
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+
+    <!-- Inclusão da barra de navegação -->
+    <%- include("../partials/menu") %>
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Exercício 8 - Cartões Responsivos</h2>
+
+        <!-- Grelha com cartões responsivos -->
+        <div class="row g-4">
+            <!-- Cartão 1 -->
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Cartão 1</h5>
+                        <p class="card-text">Este é um exemplo de cartão responsivo utilizando os componentes do Bootstrap na Ficha 3.</p>
+                        <a href="#" class="btn btn-primary">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cartão 2 -->
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Cartão 2</h5>
+                        <p class="card-text">O comportamento RWD ajusta automaticamente a disposição dos cartões conforme o tamanho do ecrã.</p>
+                        <a href="#" class="btn btn-primary">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cartão 3 -->
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Cartão 3</h5>
+                        <p class="card-text">A classe h-100 garante que todos os cartões na mesma linha ficam com a mesma altura.</p>
+                        <a href="#" class="btn btn-primary">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cartão 4 -->
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Cartão 4</h5>
+                        <p class="card-text">Estrutura modular integrada com o motor de templates EJS e parciais de navegação.</p>
+                        <a href="#" class="btn btn-primary">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

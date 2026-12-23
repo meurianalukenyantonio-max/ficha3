@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Exercício 6 - Grelha Responsiva</title>
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+
+    <!-- Inclusão da barra de navegação -->
+    <%- include("../partials/menu") %>
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Exercício 6 - Grelha de 4 Colunas</h2>
+
+        <!-- Grelha com 1 linha e 4 colunas de largura equitativa -->
+        <div class="row">
+            <div class="col bg-primary text-white p-4 border text-center">Coluna 1</div>
+            <div class="col bg-secondary text-white p-4 border text-center">Coluna 2</div>
+            <div class="col bg-success text-white p-4 border text-center">Coluna 3</div>
+            <div class="col bg-danger text-white p-4 border text-center">Coluna 4</div>
+        </div>
+    </div>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Exercício 7 - Adaptação RWD da Grelha</title>
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+
+    <!-- Inclusão da barra de navegação -->
+    <%- include("../partials/menu") %>
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Exercício 7 - Adaptação RWD da Grelha</h2>
+
+        <!-- Grelha responsiva: 1 no telemóvel, 2 no tablet, 3 no laptop, 4 no desktop -->
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3 bg-primary text-white p-4 border text-center rounded">Coluna 1</div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3 bg-secondary text-white p-4 border text-center rounded">Coluna 2</div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3 bg-success text-white p-4 border text-center rounded">Coluna 3</div>
+            <div class="col-12 col-md-6 col-lg-4 col-xl-3 bg-danger text-white p-4 border text-center rounded">Coluna 4</div>
+        </div>
+    </div>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
